@@ -1,4 +1,4 @@
-<p>### Reflexi&oacute;n Afiffe Retamozo</p>
+
 
 <table>
 	<tbody>
